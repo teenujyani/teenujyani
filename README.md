@@ -64,29 +64,12 @@ github: teenujyani
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,vercel" alt="Tools and Platforms" />
 </p>
-
+---
 ---
 
-## 📊 GitHub Stats
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=teenujyani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teenujyani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  ✨ <b>Thank you for visiting my profile!</b> ✨
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=teenujyani&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
-<p align="center">
-  <sub>Top Languages reflect the code in my public repositories, not my experience or skill level.</sub>
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=teenujyani&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</p>
 
